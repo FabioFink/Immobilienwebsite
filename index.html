@@ -1,52 +1,60 @@
 <!doctype html>
 <html lang="de">
 <head>
+  <title>NEXT HOME Wien – Immobilien in Ihrer Region</title>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>[Maklerfirma] – Immobilien in Ihrer Region</title>
-  <meta name="description" content="Finden Sie Ihre Traumimmobilie – kuratierte Angebote, persönliche Beratung und transparente Abwicklung." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
+  <meta name="description" content="NEXT HOME Wien – kuratierte Objekte, persönliche Beratung und transparente Abwicklung.">
 </head>
 <body>
+
 <header>
   <div class="container nav">
-    <a href="index.html" class="brand"><span class="logo"></span><span>[Maklerfirma]</span></a>
-    <nav>
+    <a href="index.html" class="brand"><span class="logo"></span><span>NEXT HOME Wien</span></a>
+    <nav aria-label="Hauptnavigation">
       <ul>
-        <li><a class="active" href="index.html">Start</a></li>
-        <li><a href="immobilien.html">Immobilien</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a class="active" href="index.html">Immobilien</a></li> <li><a  href="unternehmen.html">Unternehmen</a></li> <li><a  href="services.html">Services</a></li> <li><a  href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </div>
 </header>
+
 <main>
   <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <h1>Ihre Traumimmobilie in Beige, Creme & Sand</h1>
-        <p class="lede">[Maklerfirma] begleitet Sie von der Suche bis zum Einzug: persönlich, transparent und effizient.</p>
-        <div style="margin-top:1rem">
-          <a class="btn primary" href="immobilien.html">Jetzt Immobilie finden</a>
-          <a class="btn" href="kontakt.html">Beratung anfragen</a>
+    <div class="container">
+      <div class="hero-video">
+        <video src="assets/hero.mp4" autoplay muted loop playsinline poster="assets/hero-fallback.jpg"></video>
+        <div class="hero-overlay">
+          <div class="inner">
+            <h1>Ihre Traumimmobilie in Wien</h1>
+            <p class="lead">Warm, elegant und persönlich – Wohnungen & Häuser in guten Lagen.</p>
+            <div class="hero-cta">
+              <a class="btn primary" href="index.html#angebote">Jetzt Immobilie finden</a>
+              <a class="btn" href="kontakt.html">Beratung anfragen</a>
+            </div>
+          </div>
         </div>
       </div>
-      <div><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1200&auto=format&fit=crop" alt="Beispiel Immobilie" /></div>
     </div>
   </section>
 
-  <section>
+  <section id="angebote">
     <div class="container">
       <div class="section-head">
-        <h2>Top‑Angebote</h2>
-        <p class="section-desc">Ausgewählte Immobilien – von uns geprüft.</p>
+        <h2>Ausgewählte Objekte</h2>
+        <p class="section-desc">Kuratierte Immobilien – geprüft & fotostark präsentiert.</p>
       </div>
       <div class="listing-grid">
         <article class="tile">
           <img src="https://images.unsplash.com/photo-1600585154340-1e4ce9a7f7c1?q=80&w=1200&auto=format&fit=crop" alt="Modernes Townhouse" />
           <div class="tile-body">
             <h3>Modernes Townhouse</h3>
-            <p class="meta">110 m² · 3 Zimmer · Wien</p>
+            <p class="meta">110 m² · 3 Zimmer · 1220 Wien</p>
             <p><strong>€ 549.000</strong></p>
             <a class="btn primary" href="detail.html">Details ansehen</a>
           </div>
@@ -55,7 +63,7 @@
           <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1200&auto=format&fit=crop" alt="Penthouse mit Terrasse" />
           <div class="tile-body">
             <h3>Penthouse mit Terrasse</h3>
-            <p class="meta">145 m² · 4 Zimmer · Wien</p>
+            <p class="meta">145 m² · 4 Zimmer · 1060 Wien</p>
             <p><strong>€ 1.190.000</strong></p>
             <a class="btn primary" href="detail.html">Details ansehen</a>
           </div>
@@ -64,7 +72,7 @@
           <img src="https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?q=80&w=1200&auto=format&fit=crop" alt="Altbau mit Charme" />
           <div class="tile-body">
             <h3>Altbau mit Charme</h3>
-            <p class="meta">98 m² · 3 Zimmer · Wien</p>
+            <p class="meta">98 m² · 3 Zimmer · 1090 Wien</p>
             <p><strong>€ 489.000</strong></p>
             <a class="btn primary" href="detail.html">Details ansehen</a>
           </div>
@@ -73,19 +81,28 @@
     </div>
   </section>
 </main>
+
 <footer>
   <div class="container footgrid">
     <div>
-      <div class="brand"><span class="logo"></span><span>[Maklerfirma]</span></div>
-      <p class="legal">© <span id="y"></span> [Maklerfirma]. Alle Rechte vorbehalten.</p>
+      <div class="brand"><span class="logo"></span><span>NEXT HOME Wien</span></div>
+      <p class="legal">© <span id="y"></span> NEXT HOME Wien. Alle Rechte vorbehalten.</p>
     </div>
     <div>
       <h4>Kontakt</h4>
-      <p>Telefon: <a href="tel:+43123456789">+43 1 234 56 789</a><br>
-         E‑Mail: <a href="mailto:hallo@maklerfirma.tld">hallo@maklerfirma.tld</a></p>
+      <p>Telefon: <a href="tel:+43123456789">+43 1 234 56 789</a><br>E‑Mail: <a href="mailto:hallo@nexthome.at">hallo@nexthome.at</a></p>
+    </div>
+    <div>
+      <h4>Adresse</h4>
+      <p>Herrengasse 1<br>1010 Wien</p>
+    </div>
+    <div>
+      <h4>Folgen</h4>
+      <p><a href="#">Instagram</a> · <a href="#">LinkedIn</a></p>
     </div>
   </div>
 </footer>
 <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+
 </body>
 </html>

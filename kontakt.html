@@ -1,39 +1,70 @@
 <!doctype html>
 <html lang="de">
 <head>
+  <title>Kontakt – NEXT HOME Wien</title>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Kontakt – [Maklerfirma]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
 </head>
 <body>
+
 <header>
   <div class="container nav">
-    <a href="index.html" class="brand"><span class="logo"></span><span>[Maklerfirma]</span></a>
-    <nav>
+    <a href="index.html" class="brand"><span class="logo"></span><span>NEXT HOME Wien</span></a>
+    <nav aria-label="Hauptnavigation">
       <ul>
-        <li><a href="index.html">Start</a></li>
-        <li><a href="immobilien.html">Immobilien</a></li>
-        <li><a class="active" href="kontakt.html">Kontakt</a></li>
+        <li><a  href="index.html">Immobilien</a></li> <li><a  href="unternehmen.html">Unternehmen</a></li> <li><a  href="services.html">Services</a></li> <li><a class="active" href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </div>
 </header>
+
 <main class="container" style="padding-top:2rem">
   <h1>Kontakt</h1>
-  <p>Wir freuen uns auf Ihre Anfrage.</p>
-  <form onsubmit="event.preventDefault(); alert('Nachricht gesendet! (Demo)')">
-    <label>Name<br><input required /></label><br><br>
-    <label>E-Mail<br><input type="email" required /></label><br><br>
-    <label>Nachricht<br><textarea rows="5"></textarea></label><br><br>
-    <button class="btn primary">Senden</button>
-  </form>
+  <p class="lead">Wir melden uns in der Regel innerhalb von 24 Stunden.</p>
+  <div class="two">
+    <div class="card">
+      <h2>Anfrage senden</h2>
+      <form onsubmit="event.preventDefault(); alert('Danke – Ihre Nachricht wurde gesendet. (Demo)')">
+        <label>Ihr Name<br><input required placeholder="Max Mustermann" style="width:100%"></label><br><br>
+        <label>E‑Mail<br><input required type="email" placeholder="max@beispiel.tld" style="width:100%"></label><br><br>
+        <label>Nachricht<br><textarea rows="6" placeholder="Wie dürfen wir helfen?" style="width:100%"></textarea></label><br><br>
+        <button class="btn primary" type="submit">Nachricht senden</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Büro</h2>
+      <p>Herrengasse 1, 1010 Wien<br>Telefon: <a href="tel:+43123456789">+43 1 234 56 789</a><br>E‑Mail: <a href="mailto:hallo@nexthome.at">hallo@nexthome.at</a></p>
+      <img src="https://images.unsplash.com/photo-1545156521-77bd85671d47?q=80&w=1200&auto=format&fit=crop" alt="Büroansicht Wien" />
+    </div>
+  </div>
 </main>
+
 <footer>
   <div class="container footgrid">
-    <div>[Maklerfirma] © <span id="y"></span></div>
+    <div>
+      <div class="brand"><span class="logo"></span><span>NEXT HOME Wien</span></div>
+      <p class="legal">© <span id="y"></span> NEXT HOME Wien. Alle Rechte vorbehalten.</p>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <p>Telefon: <a href="tel:+43123456789">+43 1 234 56 789</a><br>E‑Mail: <a href="mailto:hallo@nexthome.at">hallo@nexthome.at</a></p>
+    </div>
+    <div>
+      <h4>Adresse</h4>
+      <p>Herrengasse 1<br>1010 Wien</p>
+    </div>
+    <div>
+      <h4>Folgen</h4>
+      <p><a href="#">Instagram</a> · <a href="#">LinkedIn</a></p>
+    </div>
   </div>
 </footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+
 </body>
 </html>
