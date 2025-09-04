@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exposé – Beispielimmobilie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="logo"></span><span>[Maklerfirma]</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="immobilien.html">Immobilien</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container" style="padding-top:2rem">
+  <h1>Penthouse mit Terrasse</h1>
+  <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1200&auto=format&fit=crop" alt="Penthouse" />
+  <p><strong>Preis:</strong> € 1.190.000<br>
+     <strong>Größe:</strong> 145 m² · 4 Zimmer<br>
+     <strong>Lage:</strong> 1060 Wien</p>
+  <h2>Beschreibung</h2>
+  <p>Elegantes Wohnen mit Terrasse, viel Licht, hochwertige Ausstattung. Dieses Exposé ist eine Demo-Seite.</p>
+  <h2>Kontakt</h2>
+  <form onsubmit="event.preventDefault(); alert('Danke! Wir melden uns. (Demo)')">
+    <label>Name<br><input required /></label><br><br>
+    <label>E-Mail<br><input type="email" required /></label><br><br>
+    <button class="btn primary">Exposé anfordern</button>
+  </form>
+</main>
+<footer>
+  <div class="container footgrid">
+    <div>[Maklerfirma] © <span id="y"></span></div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

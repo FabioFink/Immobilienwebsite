@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontakt – [Maklerfirma]</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="logo"></span><span>[Maklerfirma]</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="immobilien.html">Immobilien</a></li>
+        <li><a class="active" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container" style="padding-top:2rem">
+  <h1>Kontakt</h1>
+  <p>Wir freuen uns auf Ihre Anfrage.</p>
+  <form onsubmit="event.preventDefault(); alert('Nachricht gesendet! (Demo)')">
+    <label>Name<br><input required /></label><br><br>
+    <label>E-Mail<br><input type="email" required /></label><br><br>
+    <label>Nachricht<br><textarea rows="5"></textarea></label><br><br>
+    <button class="btn primary">Senden</button>
+  </form>
+</main>
+<footer>
+  <div class="container footgrid">
+    <div>[Maklerfirma] © <span id="y"></span></div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

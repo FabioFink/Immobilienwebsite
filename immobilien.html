@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Immobiliensuche – [Maklerfirma]</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="logo"></span><span>[Maklerfirma]</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a class="active" href="immobilien.html">Immobilien</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="container" style="padding-top:2rem">
+    <div class="grid2" style="align-items:start">
+      <aside class="filters">
+        <h3>Suche verfeinern</h3>
+        <div class="row">
+          <label>Ort<br><input placeholder="z. B. Wien, Graz"></label>
+          <label>Umkreis<br>
+            <select><option>+0 km</option><option>+5 km</option><option>+10 km</option><option>+20 km</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label>Preis bis<br><input placeholder="z. B. 600000 €"></label>
+          <label>Größe ab<br><input placeholder="z. B. 80 m²"></label>
+        </div>
+        <label>Immobilientyp<br>
+          <select>
+            <option>Wohnung</option><option>Haus</option><option>Penthouse</option><option>Gewerbe</option>
+          </select>
+        </label>
+        <div style="display:flex; gap:.5rem; margin-top:.75rem; flex-wrap:wrap">
+          <button class="btn primary" onclick="alert('Dies ist nur eine Demo – Filter wird hier nicht angewendet.')">Anwenden</button>
+          <button class="btn" onclick="alert('Dies ist nur eine Demo – Suche gespeichert!')">Suche speichern</button>
+        </div>
+      </aside>
+
+      <section>
+        <div class="section-head">
+          <h2>Gefundene Objekte</h2>
+          <p class="section-desc">Demo: 6 Objekte</p>
+        </div>
+        <div class="listing-grid">
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop" alt="Objekt 1" />
+            <div class="tile-body">
+              <h3>Stadtwohnung im Zentrum</h3>
+              <p class="meta">95 m² · 3 Zimmer · 1010 Wien</p>
+              <p><strong>€ 650.000</strong></p>
+              <a class="btn primary" href="detail.html">Details ansehen</a>
+            </div>
+          </article>
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=1200&auto=format&fit=crop" alt="Objekt 2" />
+            <div class="tile-body">
+              <h3>Familienhaus mit Garten</h3>
+              <p class="meta">140 m² · 5 Zimmer · 1220 Wien</p>
+              <p><strong>€ 790.000</strong></p>
+              <a class="btn primary" href="detail.html">Details ansehen</a>
+            </div>
+          </article>
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1599427303058-f04cbcf4756f?q=80&w=1200&auto=format&fit=crop" alt="Objekt 3" />
+            <div class="tile-body">
+              <h3>Penthouse mit Dachterrasse</h3>
+              <p class="meta">160 m² · 4 Zimmer · 1060 Wien</p>
+              <p><strong>€ 1.250.000</strong></p>
+              <a class="btn primary" href="detail.html">Details ansehen</a>
+            </div>
+          </article>
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1502003148287-a82ef80a6abc?q=80&w=1200&auto=format&fit=crop" alt="Objekt 4" />
+            <div class="tile-body">
+              <h3>Altbau mit Charme</h3>
+              <p class="meta">105 m² · 3 Zimmer · 1090 Wien</p>
+              <p><strong>€ 540.000</strong></p>
+              <a class="btn primary" href="detail.html">Details ansehen</a>
+            </div>
+          </article>
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1200&auto=format&fit=crop" alt="Objekt 5" />
+            <div class="tile-body">
+              <h3>Reihenhaus im Grünen</h3>
+              <p class="meta">120 m² · 4 Zimmer · 1130 Wien</p>
+              <p><strong>€ 590.000</strong></p>
+              <a class="btn primary" href="detail.html">Details ansehen</a>
+            </div>
+          </article>
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1597007066250-76fcfbf60f6a?q=80&w=1200&auto=format&fit=crop" alt="Objekt 6" />
+            <div class="tile-body">
+              <h3>Loftwohnung</h3>
+              <p class="meta">85 m² · 2 Zimmer · 1070 Wien</p>
+              <p><strong>€ 480.000</strong></p>
+              <a class="btn primary" href="detail.html">Details ansehen</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container footgrid">
+    <div>
+      <div class="brand"><span class="logo"></span><span>[Maklerfirma]</span></div>
+      <p class="legal">© <span id="y"></span> [Maklerfirma]. Alle Rechte vorbehalten.</p>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
