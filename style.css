@@ -1,0 +1,133 @@
+/* Makler-Website – Beige/Creme/Sandfarben Design */
+:root {
+  --sand: #E7DCCB;
+  --beige: #F4EFE6;
+  --cream: #FAF7F2;
+  --taupe: #BBAE9F;
+  --brown: #6E5E4E;
+  --ink: #2F2A24;
+  --accent: #C7A17A; /* warmer Sandton */
+  --radius: 16px;
+  --shadow: 0 8px 24px rgba(47,42,36,.12);
+  --maxw: 1180px;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--cream), var(--beige));
+}
+a { color: var(--brown); text-decoration: none; }
+a:hover { color: var(--accent); }
+.container {
+  width: min(100% - 2rem, var(--maxw));
+  margin-inline: auto;
+}
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid var(--taupe);
+  background: var(--sand);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+.btn.primary {
+  background: linear-gradient(135deg, var(--accent), #d9b58a);
+  color: #232018;
+  border: none;
+}
+.btn:hover { opacity: 0.9; }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(250,247,242,.9);
+  border-bottom: 1px solid rgba(47,42,36,.08);
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .8rem 0;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  font-weight: 800;
+}
+.brand .logo {
+  width: 36px; height: 36px;
+  border-radius: 8px;
+  background: conic-gradient(from 200deg, var(--accent), var(--sand), var(--beige));
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  padding: .5rem .75rem;
+  border-radius: 8px;
+}
+nav a.active,
+nav a:hover {
+  background: rgba(199,161,122,.2);
+}
+.hero { padding: 5rem 0 3rem; }
+.hero-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+}
+.hero h1 {
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin-bottom: 1rem;
+}
+.lede { color: #6b6258; }
+section { padding: 3rem 0; }
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1rem;
+}
+h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+.section-desc { color: #6b6258; }
+.listing-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+.tile {
+  background: var(--cream);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.tile-body { padding: 1rem; }
+.tile h3 { margin-top: 0.3rem; }
+footer {
+  margin-top: 3rem;
+  padding: 2rem 0;
+  border-top: 1px solid rgba(47,42,36,.08);
+  color: #6b6258;
+}
+.footgrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
